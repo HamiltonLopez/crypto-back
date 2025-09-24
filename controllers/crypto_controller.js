@@ -1,5 +1,5 @@
 import api from "../config/api.js";
-import { findOrCreateCrypto, saveCryptoData, getHistory } from "../models/crypto.model.js";
+import { findOrCreateCrypto, saveCryptoData, getHistory } from "../models/crypto_model.js";
 
 export const getCryptoData = async (req, res) => {
   try {
